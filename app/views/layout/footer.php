@@ -8,7 +8,7 @@
         <div class="footer-container">
             <p>&copy; <?php echo date('Y'); ?> Government Citizen Complaint Management System (GCCMS) - Sri Lanka. All Rights Reserved.</p>
             <p style="font-size: 0.75rem; margin-top: 8px; color: var(--text-muted);">
-                <i class="fas fa-shield-alt"></i> Secure Government Portal. All submissions are audited. Managed by the Ministry of Technology.
+                <i class="fas fa-desktop"></i> Develope by Theekshana Thennakoon.
             </p>
         </div>
     </footer>
